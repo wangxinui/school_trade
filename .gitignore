@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Django
+db.sqlite3
+db.sqlite3-journal
+/media/
+/staticfiles/
+
+# 本地 MySQL 测试实例（数据/日志/证书，不应入库）
+.mysql-test/
+
+# IDE / editors
+.idea/
+.vscode/
+*.iml
+
+# Trae / editor tooling artifacts
+.trae/
+.trae-html-share-packages/
+
+# Environment / secrets
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
